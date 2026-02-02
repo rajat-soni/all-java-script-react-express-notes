@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GSAP Test</title>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f2f2f2;
+    }
+
+    .box {
+      width: 200px;
+      height: 200px;
+      background: gold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 22px;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">GSAP</div>
+
+  <script>
+    gsap.from(".box", {
+      y: 80,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out"
+    });
+  </script>
+
+</body>
+</html>
